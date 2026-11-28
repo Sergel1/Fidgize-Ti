@@ -25,10 +25,9 @@ FIDGIEZ Ti combines a mechanical fidget wheel with basic desk productivity tools
 
 
 ## Schematic| PCB Layout | 3D PCB Render
-| Schematics | Pcb Editor |  3D render          |
-| :---: |  :---: | :---: | 
-
-|![Schematic](assets/FIDGIZE_TI_schemantics.png)| ![PCB Layout](assets/Figize_Ti_Editor.png) | ![PCB Render](assets/Fidgize_Ti_pcb_render.png) |
+| Schematics | PCB Editor | 3D Render |
+|:----------:|:----------:|:---------:|
+| ![Schematic](assets/FIDGIZE_TI_schemantics.png) | ![PCB Layout](assets/Figize_Ti_Editor.png) | ![PCB Render](assets/Fidgize_Ti_pcb_render.png) |
 
 
 
