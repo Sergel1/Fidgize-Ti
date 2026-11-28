@@ -23,17 +23,12 @@ FIDGIEZ Ti combines a mechanical fidget wheel with basic desk productivity tools
 - **Actuators:** Main DC motor, haptic coin vibration motor, passive buzzer
 - **UI & Feedback:** Status LED, 2 tactile push buttons
 
-## Schematic
 
-![Schematic](assets/FIDGIZE_TI_schemantics.png)
+## Schematic| PCB Layout | 3D PCB Render
+| Schematics | J1 Exploded View | 
+| :---: |  :---: | :---: | 
 
-## PCB Layout
-
-![PCB Layout](assets/Figize_Ti_Editor.png)
-
-## 3D PCB Render
-
-![PCB Render](assets/Fidgize_Ti_pcb_render.png)
+|![Schematic](assets/FIDGIZE_TI_schemantics.png)| ![PCB Layout](assets/Figize_Ti_Editor.png) | ![PCB Render](assets/Fidgize_Ti_pcb_render.png) |
 
 
 
