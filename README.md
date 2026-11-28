@@ -1,70 +1,61 @@
 # FIDGIEZ Ti
 
-A programmable fidget timer built around a Raspberry Pi Pico, SSD1306 OLED display, DRV8833 motor driver, Hall effect sensor, haptic feedback and a custom-designed PCB.
+A programmable fidget timer built around a Raspberry Pi Pico, an SSD1306 OLED display, a DRV8833 motor driver, a Hall effect sensor, and a custom PCB.
 
 ## Overview
 
-FIDGIEZ Ti combines a mechanical fidget wheel with productivity features. The device can operate as a countdown timer, focus timer, and rotation tracker. A Hall effect sensor detects wheel movement, while a 128×64 OLED provides menus, status information, RPM statistics and timer data.
+FIDGIEZ Ti combines a mechanical fidget wheel with basic desk productivity tools. It works as a countdown timer, a Pomodoro/focus timer, and a rotation tracker. A Hall effect sensor picks up wheel spins, while the 128×64 OLED handles menus, timer readouts, and live RPM stats.
 
 ## Features
 
-- Countdown timer mode
-- Focus/Pomodoro mode
-- RPM measurement
-- Hall sensor rotation tracking
-- SSD1306 OLED interface
-- Status LED
-- Audible buzzer notifications
-- Haptic vibration feedback
-- Custom PCB designed in KiCad
-- Raspberry Pi Pico based controller
+- Countdown and focus (Pomodoro) timer modes
+- Live RPM measurement and wheel rotation tracking via Hall effect sensor
+- 128×64 SSD1306 OLED interface
+- Visual, audio, and tactile alerts (status LED, passive buzzer, and vibration motor)
+- Custom 2-layer PCB designed in KiCad around the Raspberry Pi Pico
 
 ## Hardware
 
-- Raspberry Pi Pico
-- SSD1306 0.96" 128×64 OLED
-- DRV8833 dual motor driver
-- A3144 Hall effect sensor
-- Main DC motor
-- Haptic vibration motor
-- Passive buzzer
-- LED status indicator
-- 2 tactile buttons
+- **Microcontroller:** Raspberry Pi Pico
+- **Display:** SSD1306 0.96" 128×64 OLED
+- **Motor Driver:** DRV8833 dual H-bridge driver
+- **Sensor:** A3144 Hall effect sensor
+- **Actuators:** Main DC motor, haptic coin vibration motor, passive buzzer
+- **UI & Feedback:** Status LED, 2 tactile push buttons
 
 ## Schematic
 
-![Schematic](assets/FIDGIZE%20TI_schemantics.png)
+![Schematic](assets/FIDGIZE%20Ti_schemantics.png)
 
 ## PCB Layout
 
-![PCB Layout](assets/FIDGIZE%20TI_PCB_Editor.png)
+![PCB Layout](assets/Fidgize_Ti_Editor.png)
 
 ## 3D PCB Render
 
-![PCB Render](assets/week3_PCB-3d-back.png)
+![PCB Render](assets/Fidgize_Ti_pcb_render.png)
 
+## Bill of Materials (BOM)
 
-## BOM images
-![BOM](docs/bom_pcb.png)
-![BOM](docs/bom_week3.png)
+![PCB BOM](docs/bom_pcb.png)
+
+![Week 3 BOM](docs/bom_week3.png)
+
 ## Project Status
 
 - [x] Requirements defined
 - [x] Schematic completed
-- [x] PCB designed
+- [x] PCB layout designed
 - [x] Custom DRV8833 footprint created
-- [x] Gerbers generated
+- [x] Gerbers and build files exported
+- [x] Initial firmware sketch written
 - [ ] PCB ordered
-- [ ] Hardware assembly
-- [ ] Firmware testing
-- [ ] cad files in creation few generated
+- [ ] Soldering and hardware assembly
+- [ ] Firmware testing on physical hardware
+- [ ] 3D enclosure CAD files (in progress)
 
 ## Repository Contents
 
-```text
-assets/         Images and renders
-docs/           Documentation
-*.*icad_pcb     PCB design
-*.k*cad_sch     Schematic
-BOM.csv     *   Bill of Materials
-README.md    *  Project overview
+- [`Kicad/`](Kicad/) — KiCad project files ([`.kicad_pro`](Kicad/FIDGIEZ_Ti.kicad_pro)), schematic ([`.kicad_sch`](Kicad/FIDGIEZ_Tisch.kicad_sch)), PCB build files ([`pcb_build`](Kicad/pcb_build)), and Gerber/fabrication archive ([`FIDGIEZ_Ti-pcb.zip`](Kicad/FIDGIEZ_Ti-pcb.zip))
+- [`assets/`](assets/) — Schematic screenshots, PCB layout renders, and the initial Arduino/Pico sketch ([`fidget_timer.ino`](assets/fidget_timer.ino))
+- [`docs/`](docs/) — Bill of Materials screenshots and project documentation
