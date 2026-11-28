@@ -35,11 +35,7 @@ FIDGIEZ Ti combines a mechanical fidget wheel with basic desk productivity tools
 
 ![PCB Render](assets/Fidgize_Ti_pcb_render.png)
 
-## Bill of Materials (BOM)
 
-![PCB BOM](docs/bom_pcb.png)
-
-![Week 3 BOM](docs/bom_week3.png)
 
 ## Project Status
 
