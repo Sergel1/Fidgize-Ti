@@ -24,11 +24,12 @@ FIDGIEZ Ti combines a mechanical fidget wheel with basic desk productivity tools
 - **UI & Feedback:** Status LED, 2 tactile push buttons
 
 
-## Schematic| PCB Layout | 3D PCB Render
+## Schematic| PCB Layout | 3D PCB Render 
 | Schematics | PCB Editor | 3D Render |
 |:----------:|:----------:|:---------:|
 | ![Schematic](assets/FIDGIZE_TI_schemantics.png) | ![PCB Layout](assets/Figize_Ti_Editor.png) | ![PCB Render](assets/Fidgize_Ti_pcb_render.png) |
 
+![Assembly](assets/Fidgize_Ti_Assembly_pic2.png.)
 
 
 ## Project Status
