@@ -31,7 +31,7 @@ FIDGIEZ Ti combines a mechanical fidget wheel with basic desk productivity tools
 
 | PIC ONE | PIC TWO |
 | :--------:|:------------:|
-| ![Assembly](assets/Fidgize_Ti_Assembly_pic2.png) | ![Assembly pic 2][assets/Fidhizie_assembly_pic1.png)|
+| ![Assembly](assets/Fidgize_Ti_Assembly_pic2.png) | ![Assembly pic 2](assets/Fidhizie_assembly_pic1.png)|
 
 
 
